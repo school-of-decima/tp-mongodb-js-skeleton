@@ -1,7 +1,7 @@
 const { exit } = require('process');
 const { MongoClient } = require("mongodb");
 const colors = require('colors');
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 (async () => {
     const client = new MongoClient(process.env.MONGO_URI);
